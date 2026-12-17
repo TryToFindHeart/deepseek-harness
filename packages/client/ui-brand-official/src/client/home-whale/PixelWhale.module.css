@@ -1,4 +1,4 @@
-/* Layout-neutral: the wrapped scroll body stays a direct flex item of the Conversation body. */
+/* Layout-neutral: the wrapped scroll body stays a direct flex item of the Conversation body. The decorative whale canvas is hidden for the systemyuan brand. */
 .layer {
   display: contents;
 }
@@ -11,7 +11,7 @@
   z-index: -1;
   width: 100%;
   height: 100%;
-  display: block;
+  display: none;
   pointer-events: none;
   opacity: 0.18;
   color: var(--dsw-alias-label-secondary);
